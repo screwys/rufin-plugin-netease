@@ -5,6 +5,7 @@ level = 1
 summary = "Synced lyrics, some word by word"
 author = "screwys"
 repository = "https://github.com/screwys/rufin-plugin-netease"
+license = "GPL-3.0-or-later"
 
 [[adds]]
 place = "lyrics"
