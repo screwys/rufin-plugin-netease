@@ -1,0 +1,13 @@
+id = "netease"
+name = "NetEase"
+version = "1.0.0"
+level = 1
+summary = "Synced lyrics, some word by word"
+author = "screwys"
+repository = "https://github.com/screwys/rufin-plugin-netease"
+
+[[adds]]
+place = "lyrics"
+
+[access]
+internet = ["music.163.com"]
